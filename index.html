@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chelsea ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Ocean Background -->
+<div class="ocean"></div>
+<div class="wave wave1"></div>
+<div class="wave wave2"></div>
+<div class="wave wave3"></div>
+
+<!-- Floating Emojis -->
+<div class="emoji">❤️</div>
+<div class="emoji">👑</div>
+<div class="emoji">💎</div>
+<div class="emoji">🦋</div>
+<div class="emoji">🌟</div>
+<div class="emoji">🌹</div>
+
+<!-- Sea Creatures -->
+<div class="sea dolphin">🐬</div>
+<div class="sea turtle">🐢</div>
+<div class="sea fish">🐠</div>
+
+<!-- Sparkles -->
+<div id="sparkle-container"></div>
+
+<!-- Hero Section -->
+<section class="hero">
+
+<h1 class="title">
+For Chelsea ❤️
+</h1>
+
+<p class="subtitle">
+A journey for someone truly rare...
+</p>
+
+<button id="beginBtn" class="magic-btn">
+Begin The Journey ✨
+</button>
+
+</section>
+
+<!-- Typewriter Section -->
+<section id="introSection" class="hidden">
+
+<div class="glass-card">
+
+<h2>✨ A Special Message ✨</h2>
+
+<p id="typewriter"></p>
+
+<button class="magic-btn" onclick="showReasons()">
+Tell Me More ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- Reasons Section -->
+<section id="reasonsSection" class="hidden">
+
+<h2 class="section-title">
+Why You Are Amazing 💖
+</h2>
+
+<div class="card-container">
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="flip-front">💖 Kindness</div>
+<div class="flip-back">
+You care deeply for people even when they don't return the same energy.
+</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="flip-front">🌹 Beauty</div>
+<div class="flip-back">
+Your beauty shines through your heart, your smile, and your actions.
+</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="flip-front">👑 Strength</div>
+<div class="flip-back">
+You carry yourself with grace even during difficult moments.
+</div>
+</div>
+</div>
+
+<div class="flip-card">
+<div class="flip-inner">
+<div class="flip-front">💎 Rare Gem</div>
+<div class="flip-back">
+People with your heart are difficult to find and impossible to replace.
+</div>
+</div>
+</div>
+
+</div>
+
+<button class="magic-btn" onclick="showGallery()">
+See Beautiful Memories 📸
+</button>
+
+</section>
+
+<!-- Photo Gallery -->
+<section id="gallerySection" class="hidden">
+
+<h2 class="section-title">
+Beautiful Memories 📸
+</h2>
+
+<div class="gallery">
+
+<img src="https://i.postimg.cc/xCfsw7Qd/chealsea-2.png" alt="Chelsea">
+<img src="https://i.postimg.cc/8sQLSJvh/chealsea3.png" alt="Chelsea">
+<img src="https://i.postimg.cc/3NpnmHCr/cheasea-1.png" alt="Chelsea">
+<img src="https://i.postimg.cc/J4LQvvQV/cheasea-4.png" alt="Chelsea">
+
+</div>
+
+<p class="gallery-note">
+Replace these images with your favorite photos of Chelsea.
+</p>
+
+<button class="magic-btn" onclick="showLetter()">
+Open The Letter 💌
+</button>
+
+</section>
+
+<!-- Tribute Letter -->
+<section id="letterSection" class="hidden">
+
+<div class="letter-card">
+
+<h2>💌 Dear Chelsea 💌</h2>
+
+<div class="letter-text">
+
+<p>
+Since the day I got to know you, I have always known that there was something special about you.
+</p>
+
+<p>
+You are one of the kindest, most caring, and most genuine people I have ever met. You have a heart that continues to give even when the world gives little in return.
+</p>
+
+<p>
+You show up for people when they need someone. You offer comfort when someone is hurting. You encourage people when they feel weak. You bring warmth wherever you go.
+</p>
+
+<p>
+In a world where many people are quick to take, you continue to give. In a world where many people are quick to judge, you continue to understand.
+</p>
+
+<p>
+That is what makes you rare.
+</p>
+
+<p>
+I often wish the world could see you through my eyes. If they could, they would see someone truly extraordinary. They would see your strength, your kindness, your beauty, and your incredible heart.
+</p>
+
+<p>
+You deserve the same love that you freely give to others. You deserve people who appreciate your efforts, recognize your value, and celebrate the wonderful person you are.
+</p>
+
+<p>
+Never doubt your worth.
+Never forget your beauty.
+Never underestimate the impact you have on people.
+</p>
+
+<p>
+You are a light in many lives.
+You are a blessing to those who know you.
+You are a rare gem.
+You are a precious pearl hidden in the ocean of life.
+</p>
+
+<p>
+Thank you for being you.
+</p>
+
+<p>
+Thank you for your kindness.
+</p>
+
+<p>
+Thank you for your heart.
+</p>
+
+<p>
+And thank you for making this world a more beautiful place simply by being in it.
+</p>
+
+<p>
+With admiration and appreciation,
+❤️
+</p>
+
+</div>
+
+<button class="magic-btn" onclick="heartExplosion()">
+Release The Hearts ❤️
+</button>
+
+<button class="magic-btn" onclick="starSky()">
+Light Up The Sky ✨
+</button>
+
+</div>
+
+</section>
+
+<!-- Hidden Pearl -->
+<div id="pearl" title="Find the hidden pearl">
+💎
+</div>
+
+<!-- Pearl Modal -->
+<div id="pearlMessage" class="modal">
+
+<div class="modal-content">
+
+<h2>💎 Secret Treasure Found 💎</h2>
+
+<p>
+Just like this hidden pearl,
+you are rare, beautiful,
+valuable, and impossible to replace.
+</p>
+
+<button onclick="closePearl()">
+Close
+</button>
+
+</div>
+
+</div>
+
+<!-- Music Button -->
+<button id="musicBtn">
+🎵 Music
+</button>
+
+<audio id="bgMusic" loop>
+ <audio controls autoplay>
+   <source src="on fire.mp3" type="audio/mpeg">
+   <source src="on fire.wav" type="audio/wav">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
